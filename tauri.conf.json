@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Timeline Rust",
+  "version": "0.1.0",
+  "identifier": "local.timelinereader.tauri",
+  "app": {
+    "windows": [],
+    "withGlobalTauri": false,
+    "security": { "capabilities": [] }
+  },
+  "bundle": {
+    "active": false,
+    "icon": ["icons/icon.png"],
+    "macOS": { "minimumSystemVersion": "14.0" }
+  }
+}
