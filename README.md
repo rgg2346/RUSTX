@@ -1,4 +1,4 @@
-#RustX
+# RustX
 
 A macOS comparison app for Timeline Reader. Tauri and Rust host the official X Home page in one system WebKit view. The controls are native menu items. The X page has no Tauri capabilities or application commands.
 
